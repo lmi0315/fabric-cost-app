@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T13:33:29.290867+00:00",
-  "lastCheckedAt": "2026-12-16T13:33:29.290867+00:00",
+  "updatedAt": "2026-12-17T08:34:31.545720+00:00",
+  "lastCheckedAt": "2026-12-17T08:34:31.545720+00:00",
   "method": "public-multi-source-dated-headlines-v2.1",
   "prices": {
     "viscose": {
       "name": "粘胶短纤",
       "priceYuanPerKg": 14.72,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1091857.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1091977.html",
       "specification": "粘胶短纤行业报价，仅供成本估算",
       "status": "market"
     },
@@ -23,26 +23,26 @@
     },
     "polyester": {
       "name": "涤纶短纤",
-      "priceYuanPerKg": 8.3503,
-      "date": "2026-12-16",
+      "priceYuanPerKg": 8.3456,
+      "date": "2026-12-17",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1091859.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1091979.html",
       "specification": "涤纶短纤行业报价，仅供成本估算",
       "status": "market"
     },
     "spandex": {
       "name": "氨纶",
       "priceYuanPerKg": 28.1667,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1091847.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1091967.html",
       "specification": "氨纶行业报价，仅供成本估算",
       "status": "market"
     },
     "cotton": {
       "name": "皮棉",
-      "priceYuanPerKg": 16.711,
-      "date": "2026-12-16",
+      "priceYuanPerKg": 16.73,
+      "date": "2026-12-17",
       "source": "中国棉花信息网",
       "sourceUrl": "https://cottonchina.org.cn/",
       "specification": "中国棉花价格指数 CC Index 3128B；不等于任意规格棉花采购价",
@@ -53,20 +53,20 @@
     {
       "source": "纺织网资讯",
       "url": "https://info.texnet.com.cn/pro--1.html",
-      "status": "no_matching_quotes",
-      "candidates": 0
+      "status": "ok",
+      "candidates": 6
     },
     {
       "source": "纺织网资讯",
       "url": "https://info.texnet.com.cn/pro--2.html",
       "status": "ok",
-      "candidates": 10
+      "candidates": 6
     },
     {
       "source": "纺织网资讯",
       "url": "https://info.texnet.com.cn/pro--3.html",
-      "status": "ok",
-      "candidates": 2
+      "status": "no_matching_quotes",
+      "candidates": 0
     },
     {
       "source": "纺织网资讯",
