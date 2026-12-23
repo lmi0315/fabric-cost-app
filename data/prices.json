@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-22T09:07:23.281388+00:00",
-  "lastCheckedAt": "2026-12-22T09:07:23.281388+00:00",
+  "updatedAt": "2026-12-23T08:53:03.691739+00:00",
+  "lastCheckedAt": "2026-12-23T08:53:03.691739+00:00",
   "method": "public-multi-source-dated-headlines-v2.1",
   "prices": {
     "viscose": {
       "name": "粘胶短纤",
-      "priceYuanPerKg": 14.72,
-      "date": "2026-12-21",
+      "priceYuanPerKg": 14.56,
+      "date": "2026-12-23",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1092271.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1092532.html",
       "specification": "粘胶短纤行业报价，仅供成本估算",
       "status": "market"
     },
     "nylon": {
       "name": "锦纶POY",
       "priceYuanPerKg": 14.15,
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1092269.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1092530.html",
       "specification": "锦纶POY行业报价，仅供成本估算",
       "status": "market"
     },
     "polyester": {
       "name": "涤纶短纤",
-      "priceYuanPerKg": 8.4509,
-      "date": "2026-12-22",
+      "priceYuanPerKg": 8.4452,
+      "date": "2026-12-23",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1092415.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1092534.html",
       "specification": "涤纶短纤行业报价，仅供成本估算",
       "status": "market"
     },
     "spandex": {
       "name": "氨纶",
       "priceYuanPerKg": 27.5,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "纺织网资讯",
-      "sourceUrl": "https://info.texnet.com.cn/detail-1092403.html",
+      "sourceUrl": "https://info.texnet.com.cn/detail-1092522.html",
       "specification": "氨纶行业报价，仅供成本估算",
       "status": "market"
     },
     "cotton": {
       "name": "皮棉",
-      "priceYuanPerKg": 16.801,
-      "date": "2026-12-22",
+      "priceYuanPerKg": 16.683,
+      "date": "2026-12-23",
       "source": "中国棉花信息网",
       "sourceUrl": "https://cottonchina.org.cn/",
       "specification": "中国棉花价格指数 CC Index 3128B；不等于任意规格棉花采购价",
@@ -53,14 +53,14 @@
     {
       "source": "纺织网资讯",
       "url": "https://info.texnet.com.cn/pro--1.html",
-      "status": "ok",
-      "candidates": 4
+      "status": "error",
+      "reason": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "source": "纺织网资讯",
       "url": "https://info.texnet.com.cn/pro--2.html",
       "status": "ok",
-      "candidates": 4
+      "candidates": 10
     },
     {
       "source": "纺织网资讯",
